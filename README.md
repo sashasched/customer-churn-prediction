@@ -17,7 +17,7 @@
 
 ## Датасет
 
-В проекте используется IBM Telco Customer Churn Dataset.
+В проекте используется IBM Telco Customer Churn Dataset https://github.com/IBM/telco-customer-churn-on-icp4d/blob/master/data/Telco-Customer-Churn.csv?utm_source=chatgpt.com.
 
 Датасет содержит 7043 записи о клиентах и 21 признак, описывающий характеристики обслуживания, подключённые услуги, способы оплаты и другие параметры.
 
